@@ -3,4 +3,4 @@ target/*
 test-results
 .env
 .netlify
-!target/twcss.min.js
+!target/twcss.js

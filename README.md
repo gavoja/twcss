@@ -23,7 +23,7 @@ import 'twcss' // Initialises TWCSS automatically on the document.
 Directly in browser:
 
 ```html
-<script src="https://cdn.jsdelivr.net/npm/twcss/target/twcss.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/twcss/target/twcss.js"></script>
 ```
 
 Then, somewhere in the markup:
