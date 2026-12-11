@@ -11,7 +11,7 @@ test.beforeEach(async ({ page }) => {
 
 test('default', async ({ page }) => {
   await page.goto('/test.html')
-  await expect.poll(async () => page.evaluate(() => document.body.children.length)).toEqual(7)
+  await expect.poll(async () => page.evaluate(() => document.body.children.length)).toEqual(8)
   await expect.poll(async () => page.evaluate(() => window.tw.instances.size)).toEqual(5)
 
   // Get actual rules for each instance from the page.

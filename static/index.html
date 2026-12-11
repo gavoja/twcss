@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>TWCSS - Utility-first CSS without a build step</title>
+    <meta name="description" content="TWCSS is a lightweight utility-first CSS runtime inspired by Tailwind CSS and Twind. Use the tw attribute to style HTML, frameworks, and Shadow DOM without a CSS build step.">
+    <meta name="theme-color" content="#101512">
+    <meta property="og:type" content="website">
+    <meta property="og:site_name" content="TWCSS">
+    <meta property="og:title" content="TWCSS - Utility-first CSS without a build step">
+    <meta property="og:description" content="A lightweight CSS runtime that turns Tailwind-style utilities into CSS in the browser. One import, zero dependencies.">
+    <meta name="twitter:card" content="summary">
+    <meta name="twitter:title" content="TWCSS - Utility-first CSS without a build step">
+    <meta name="twitter:description" content="A lightweight CSS runtime that turns Tailwind-style utilities into CSS in the browser. One import, zero dependencies.">
+    <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 40 40'%3E%3Crect width='40' height='40' rx='10' fill='%23dafa70'/%3E%3Cpath d='m22 7-12 15h9l-1 11 12-15h-9z' fill='%23101512'/%3E%3C/svg%3E">
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareSourceCode",
+        "name": "TWCSS",
+        "description": "A lightweight utility-first CSS runtime inspired by Tailwind CSS and Twind.",
+        "codeRepository": "https://github.com/gavoja/twcss",
+        "programmingLanguage": "JavaScript",
+        "runtimePlatform": "Web browser",
+        "license": "https://opensource.org/license/mit"
+      }
+    </script>
+    <script src="twcss.js"></script>
+  </head>
+  <body tw="scheme-dark bg-stone-950 text-stone-50 font-sans leading-[1.6] selection:bg-lime-300 selection:text-stone-950 motion-safe:animate-fade">
+    <a tw="absolute left-3 top-0 z-10 -translate-y-full rounded-lg bg-lime-300 px-4 py-2 font-bold text-stone-950 opacity-0 focus:translate-y-0 focus:opacity-100" href="#main">Skip to content</a>
+    <header tw="border-b border-stone-700">
+      <nav tw="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-4 lg:px-6" aria-label="Main navigation">
+        <a tw="inline-flex items-center gap-2 font-mono text-lg font-bold" href="./">
+          <svg width="32" height="32" viewBox="0 0 40 40" aria-hidden="true"><rect width="40" height="40" rx="10" fill="#dafa70"/><path d="m22 7-12 15h9l-1 11 12-15h-9z" fill="#101512"/></svg>
+          <span tw="translate-y-0.5">TWCSS</span>
+        </a>
+        <div tw="flex flex-wrap items-center gap-x-5 gap-y-2 text-sm font-semibold text-stone-300">
+          <a tw="hover:text-lime-300 focus-visible:text-lime-300" href="#quickstart">Quick start</a>
+          <a tw="hover:text-lime-300 focus-visible:text-lime-300" href="https://github.com/gavoja/twcss/blob/main/REFERENCE.md">Docs</a>
+          <a tw="hover:text-lime-300 focus-visible:text-lime-300" href="https://github.com/gavoja/twcss">GitHub</a>
+        </div>
+      </nav>
+    </header>
+    <main id="main" tabindex="-1">
+      <section tw="relative isolate border-b border-stone-700 bg-image-[radial-gradient(ellipse_at_77%_35%,#243728,transparent_65%)]" aria-labelledby="hero-title">
+        <div tw="pointer-events-none absolute inset-0 -z-10 bg-image-[linear-gradient(to_right,#b8dbad14_1px,transparent_1px),linear-gradient(to_bottom,#b8dbad14_1px,transparent_1px)] bg-size-[2rem_2rem] mask-[radial-gradient(ellipse_at_78%_37%,#000,transparent_72%)]" aria-hidden="true"></div>
+        <div tw="mx-auto grid max-w-6xl grid-cols-1 items-center gap-10 px-4 py-16 lg:grid-cols-2 lg:gap-12 lg:px-6 lg:py-24">
+          <div>
+            <p tw="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-lime-300">The utility-first CSS runtime</p>
+            <h1 id="hero-title" tw="my-5 text-[clamp(2.65rem,8vw,4.75rem)] font-extrabold leading-none tracking-tighter lg:text-[clamp(3.5rem,5.2vw,4.75rem)]">Utility-first CSS. <span tw="block text-lime-300">No build step.</span></h1>
+            <p tw="max-w-xl text-lg text-stone-300">TWCSS turns Tailwind-style utilities into CSS in the browser. Import it once, add a <code tw="font-mono text-stone-50">tw</code> attribute, and style right in your markup.</p>
+            <div tw="mt-7 flex">
+              <a tw="cursor-pointer rounded-lg border border-stone-700 bg-stone-900 px-4 py-2.5 text-sm font-bold hover:border-lime-300 motion-safe:transition-colors motion-safe:duration-200" href="https://github.com/gavoja/twcss/blob/main/REFERENCE.md">Read the docs</a>
+            </div>
+          </div>
+          <div tw="w-full min-w-0 max-w-xl overflow-hidden rounded-2xl border border-stone-700 bg-stone-950 shadow-2xl">
+            <div tw="flex items-center justify-between border-b border-stone-700 bg-stone-900 px-4 py-3">
+              <span tw="flex gap-1.5" aria-hidden="true"><span tw="h-1.5 w-1.5 rounded-full bg-lime-300"></span><span tw="h-1.5 w-1.5 rounded-full bg-stone-500"></span><span tw="h-1.5 w-1.5 rounded-full bg-stone-500"></span></span>
+              <span tw="font-mono text-xs font-bold uppercase tracking-widest text-stone-300">index.html</span>
+            </div>
+            <pre tw="px-4 py-5 font-mono text-sm leading-[1.7] whitespace-pre-wrap wrap-anywhere"><code><span tw="text-sky-300">&lt;div</span> <span tw="text-orange-300">tw</span>=<span tw="text-lime-300">"rounded-xl bg-lime-300
+         p-4 font-bold text-lime-950"</span><span tw="text-sky-300">&gt;</span>
+  Hello, utilities.
+<span tw="text-sky-300">&lt;/div&gt;</span></code></pre>
+            <div tw="grid gap-3 border-t border-stone-700 bg-stone-900 p-4">
+              <p tw="flex items-center gap-2 font-mono text-xs font-bold uppercase tracking-widest text-stone-300"><span tw="h-1.5 w-1.5 rounded-full bg-lime-300" aria-hidden="true"></span> Browser preview</p>
+              <div tw="rounded-xl bg-lime-300 p-4 font-bold text-lime-950">Hello, utilities.</div>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section tw="mx-auto max-w-6xl px-4 py-12 lg:px-6 lg:py-20" aria-labelledby="features-title">
+        <p tw="font-mono text-xs font-bold uppercase tracking-widest text-lime-300">Why TWCSS</p>
+        <h2 id="features-title" tw="mb-6 mt-2 text-3xl font-bold leading-[1.15] tracking-tight lg:text-5xl">What you get with one import</h2>
+        <div tw="grid grid-cols-1 gap-4 md:grid-cols-3 lg:grid-cols-3">
+          <article tw="rounded-xl border border-stone-700 bg-stone-900 p-5 hover:border-lime-300/50 motion-safe:transition-all motion-safe:duration-200 motion-safe:hover:-translate-y-0.5">
+            <span tw="grid h-10 w-10 place-items-center rounded-lg bg-lime-900/50 text-lime-300"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m13 2-9 12h7l-1 8 10-12h-7z"/></svg></span>
+            <h3 tw="mb-1 mt-3 text-lg font-bold">Zero setup</h3>
+            <p tw="text-stone-300">Drop in a script tag or import the package. No CSS build pipeline and no runtime dependencies.</p>
+          </article>
+          <article tw="rounded-xl border border-stone-700 bg-stone-900 p-5 hover:border-lime-300/50 motion-safe:transition-all motion-safe:duration-200 motion-safe:hover:-translate-y-0.5">
+            <span tw="grid h-10 w-10 place-items-center rounded-lg bg-lime-900/50 text-lime-300"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3 9 5-9 5-9-5Zm-9 9 9 5 9-5M3 16l9 5 9-5"/></svg></span>
+            <h3 tw="mb-1 mt-3 text-lg font-bold">Framework agnostic</h3>
+            <p tw="text-stone-300">Use the same utilities in plain HTML, React, or Web Components, including elements in Shadow DOM.</p>
+          </article>
+          <article tw="rounded-xl border border-stone-700 bg-stone-900 p-5 hover:border-lime-300/50 motion-safe:transition-all motion-safe:duration-200 motion-safe:hover:-translate-y-0.5">
+            <span tw="grid h-10 w-10 place-items-center rounded-lg bg-lime-900/50 text-lime-300"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 19a9 9 0 1 1 16 0H4Zm8-4 4-5"/><circle cx="12" cy="15" r="1"/></svg></span>
+            <h3 tw="mb-1 mt-3 text-lg font-bold">About 12 kB</h3>
+            <p tw="text-stone-300">The minified, gzipped runtime generates CSS for the utilities you use, as you use them.</p>
+          </article>
+        </div>
+      </section>
+      <section id="quickstart" tw="border-y border-stone-700 bg-stone-900/60" aria-labelledby="start-title">
+        <div tw="mx-auto grid max-w-6xl grid-cols-1 items-center gap-7 px-4 py-12 lg:grid-cols-[minmax(0,3fr)_minmax(0,5fr)] lg:gap-12 lg:px-6 lg:py-20">
+          <div>
+            <p tw="font-mono text-xs font-bold uppercase tracking-widest text-lime-300">Quick start</p>
+            <h2 id="start-title" tw="mb-3 mt-2 text-3xl font-bold leading-[1.15] tracking-tight lg:text-5xl">Try TWCSS in any HTML file</h2>
+            <p tw="text-stone-300">Add the script before your page content, then put utilities in a <code tw="font-mono">tw</code> attribute.</p>
+            <a tw="mt-4 inline-block font-bold text-lime-300 underline underline-offset-4" href="https://github.com/gavoja/twcss#usage">See more usage examples</a>
+          </div>
+          <div tw="min-w-0 overflow-hidden rounded-2xl border border-stone-700 bg-stone-950 shadow-2xl">
+            <div tw="flex flex-wrap items-center justify-between gap-2 border-b border-stone-700 bg-stone-900 px-4 py-3">
+              <span tw="font-mono text-xs font-bold uppercase tracking-widest text-stone-300">HTML snippet</span>
+              <button id="copy-snippet" tw="cursor-pointer rounded-lg border border-stone-700 bg-stone-900 px-4 py-2.5 text-sm font-bold hover:border-lime-300 motion-safe:transition-colors motion-safe:duration-200" type="button" hidden>Copy snippet</button>
+            </div>
+            <pre tw="p-4 font-mono text-sm leading-[1.7] whitespace-pre-wrap wrap-anywhere"><code id="install-code"><span tw="text-sky-300">&lt;script</span> <span tw="text-orange-300">src</span>=<span tw="text-lime-300">"https://cdn.jsdelivr.net/npm/twcss/target/twcss.min.js"</span><span tw="text-sky-300">&gt;&lt;/script&gt;</span>
+
+<span tw="text-sky-300">&lt;div</span> <span tw="text-orange-300">tw</span>=<span tw="text-lime-300">"rounded-xl bg-lime-200 p-4 text-lime-950"</span><span tw="text-sky-300">&gt;</span>
+  Hello, TWCSS!
+<span tw="text-sky-300">&lt;/div&gt;</span></code></pre>
+            <span id="copy-feedback" tw="block px-4 not-empty:pb-3 text-sm text-lime-300" role="status"></span>
+          </div>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div tw="mx-auto flex max-w-6xl flex-wrap items-center justify-between gap-3 px-4 py-6 text-sm text-stone-300 lg:px-6">
+        <p>TWCSS is open source under the MIT license.</p>
+        <div tw="flex flex-wrap items-center gap-5 font-semibold">
+          <a tw="hover:text-lime-300 focus-visible:text-lime-300" href="https://github.com/gavoja/twcss">GitHub</a>
+          <a tw="hover:text-lime-300 focus-visible:text-lime-300" href="https://www.npmjs.com/package/twcss">npm package</a>
+        </div>
+      </div>
+    </footer>
+    <script>
+      if (navigator.clipboard?.writeText) {
+        const button = document.getElementById('copy-snippet');
+        const code = document.getElementById('install-code');
+        const feedback = document.getElementById('copy-feedback');
+        button.hidden = false;
+        button.addEventListener('click', async () => {
+          try {
+            await navigator.clipboard.writeText(code.textContent);
+            feedback.textContent = 'Snippet copied.';
+          } catch {
+            feedback.textContent = 'Could not copy. Select and copy the snippet manually.';
+          }
+        });
+      }
+    </script>
+  </body>
+</html>

@@ -1,4 +1,4 @@
-/* global HTMLElement, customElements */
+/* global DOMParser, HTMLElement, customElements */
 import { init, tw } from 'twcss/compiler'
 import { UTILS } from 'twcss/utils'
 import { STATES, STRING_SIZES, QUERIES } from 'twcss/constants'
@@ -50,12 +50,13 @@ document.addEventListener('DOMContentLoaded', async () => {
 // Helpers
 // -----------------------------------------------------------------------------
 
-function register (name, callback) {
+function register (name, renderFixture) {
   class CustomElement extends HTMLElement {
     constructor () {
       super()
-      this.attachShadow({ mode: 'open' })
-      this.shadowRoot.innerHTML = callback(this.shadowRoot)
+      const root = this.attachShadow({ mode: 'open' })
+      const fixture = new DOMParser().parseFromString(renderFixture(root), 'text/html')
+      root.append(...fixture.body.childNodes)
     }
   }
 

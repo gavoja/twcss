@@ -120,7 +120,7 @@ HTML:
     // Add your extensions here.
   }
 </script>
-<script src="https://cdn.jsdelivr.net/npm/twcss/target/twcss.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/twcss/target/twcss.js"></script>
 ```
 
 > [!WARNING]
