@@ -1,6 +1,6 @@
 import { defineConfig, devices } from '@playwright/test'
 
-const URL = 'http://localhost:5173'
+const URL = 'http://127.0.0.1:3000'
 
 export default defineConfig({
   testDir: 'tests/cases',

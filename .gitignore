@@ -3,3 +3,4 @@ target
 test-results
 .env
 .netlify
+static/*.js
